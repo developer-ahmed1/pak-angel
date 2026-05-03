@@ -13,5 +13,9 @@ __pycache__/
 node_modules/
 .DS_Store
 .vscode/
+.md
 .idea/
 *.log
+# Local secrets / exports — never commit
+env.txt
+secrets.txt
